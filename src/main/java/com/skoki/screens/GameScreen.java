@@ -26,9 +26,9 @@ import com.skoki.scoring.ScoringSystem;
  *
  * <h3>Controls:</h3>
  * <ul>
- *   <li>SPACE / UP – Start inrun; press again at the takeoff to jump</li>
- *   <li>W / UP – Lean forward during flight (increases lift)</li>
- *   <li>S / DOWN – Lean back during flight</li>
+ *   <li>SPACE – Start inrun; press again at the takeoff to jump</li>
+ *   <li>W / UP Arrow – Lean forward during flight (increases lift)</li>
+ *   <li>S / DOWN Arrow – Lean back during flight</li>
  *   <li>ESC – Return to main menu</li>
  * </ul>
  */

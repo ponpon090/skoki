@@ -23,11 +23,13 @@ public class GameInputProcessor extends InputAdapter {
 
     @Override
     public boolean keyDown(int keycode) {
-        if (keycode == Keys.SPACE || keycode == Keys.UP) {
+        // Jump is triggered only by SPACE to avoid conflict with lean controls
+        if (keycode == Keys.SPACE) {
             jumpPressed = true;
             jumpConsumed = false;
             return true;
         }
+        // Lean controls use W/UP and S/DOWN exclusively
         if (keycode == Keys.W || keycode == Keys.UP) {
             leanForwardHeld = true;
             return true;
